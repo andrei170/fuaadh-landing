@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>24hr Trading Academy - Trade Independently In 3-6 Months</title>
+<meta name="description" content="Learn forex trading with live sessions, a proven system, and a 3-6 month path to independence. Apply for the 24hr Trading Academy.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#09080d;--bg-2:#0f0e15;--surface:#16141e;--line:rgba(124,58,237,.12);
+--text:#f0ecf8;--muted:#9a91ab;--accent:#7c3aed;--accent-2:#a78bfa;--glow:#6d28d9;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;line-height:1.6;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background-image:linear-gradient(rgba(124,58,237,.012) 1px,transparent 1px),linear-gradient(90deg,rgba(124,58,237,.012) 1px,transparent 1px);background-size:40px 40px;pointer-events:none;z-index:0}
+body::after{content:'';position:fixed;top:-30%;left:50%;transform:translateX(-50%);width:80%;height:70%;background:radial-gradient(circle,rgba(124,58,237,.06) 0%,transparent 60%);pointer-events:none;z-index:0}
+.container{max-width:1180px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
+nav{padding:28px 0;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(9,8,13,.92);backdrop-filter:blur(14px);z-index:100}
+.nav-inner{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:22px;letter-spacing:-.03em}
+.logo span{background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.nav-cta{padding:10px 22px;background:linear-gradient(135deg,var(--accent) 0%,var(--glow) 100%);color:#fff;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px}
+section{padding:100px 0;position:relative}
+.eyebrow{display:inline-block;padding:6px 14px;background:rgba(124,58,237,.08);border:1px solid rgba(124,58,237,.25);border-radius:20px;font-size:12px;font-weight:600;color:var(--accent-2);letter-spacing:.15em;text-transform:uppercase;margin-bottom:24px}
+h1{font-size:clamp(42px,6vw,76px);font-weight:800;line-height:1.03;letter-spacing:-.03em;margin-bottom:24px}
+h1 em{font-style:normal;background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+h2{font-size:clamp(32px,4vw,48px);font-weight:700;line-height:1.15;letter-spacing:-.02em;margin-bottom:20px}
+h3{font-size:22px;font-weight:600;margin-bottom:14px}
+p{color:var(--muted);font-size:17px;max-width:680px}
+.hero{padding-top:80px;text-align:center}
+.hero p{font-size:20px;margin:0 auto 40px;max-width:720px}
+.cta-primary{display:inline-block;padding:18px 38px;background:linear-gradient(135deg,var(--accent) 0%,var(--glow) 100%);color:#fff;text-decoration:none;border-radius:12px;font-weight:700;font-size:16px;box-shadow:0 10px 40px rgba(124,58,237,.25);transition:.2s}
+.cta-primary:hover{transform:translateY(-2px)}
+.vsl-box{max-width:900px;margin:60px auto;aspect-ratio:16/9;background:linear-gradient(135deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:16px;display:flex;align-items:center;justify-content:center;position:relative}
+.vsl-box::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at center,rgba(124,58,237,.06) 0%,transparent 60%)}
+.play-btn{width:88px;height:88px;border-radius:50%;background:rgba(124,58,237,.12);border:2px solid var(--accent);display:flex;align-items:center;justify-content:center;z-index:1}
+.play-btn svg{width:32px;height:32px;fill:var(--accent-2);margin-left:4px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin:80px 0 0;padding:40px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat-num{font-size:40px;font-weight:800;background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-.03em}
+.stat-label{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-top:6px}
+.problem-grid,.pillar-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:50px}
+.card{padding:36px;background:linear-gradient(180deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:16px;transition:.3s}
+.card:hover{border-color:rgba(124,58,237,.35);transform:translateY(-4px)}
+.card-num{font-size:14px;color:var(--accent-2);font-weight:700;letter-spacing:.15em;text-transform:uppercase;margin-bottom:16px}
+.card h3{color:var(--text)}
+.card p{font-size:15px}
+.divider{height:1px;background:linear-gradient(90deg,transparent 0%,var(--line) 50%,transparent 100%)}
+.lead-capture{background:linear-gradient(135deg,rgba(124,58,237,.06) 0%,rgba(109,40,217,.04) 100%);border:1px solid rgba(124,58,237,.2);border-radius:24px;padding:70px 60px;text-align:center;margin:80px 0}
+.lead-capture h2{max-width:640px;margin:0 auto 20px}
+.form-row{display:flex;gap:12px;max-width:520px;margin:36px auto 0}
+.form-row input{flex:1;padding:18px 22px;background:var(--bg);border:1px solid var(--line);border-radius:12px;color:var(--text);font-size:15px;font-family:inherit}
+.form-row input:focus{outline:none;border-color:var(--accent)}
+.form-row button{padding:18px 32px;background:linear-gradient(135deg,var(--accent) 0%,var(--glow) 100%);color:#fff;border:none;border-radius:12px;font-weight:700;font-size:15px;cursor:pointer;font-family:inherit}
+.offer-box{background:linear-gradient(135deg,#0c0b14 0%,#15131e 100%);border:1px solid rgba(124,58,237,.2);border-radius:24px;padding:60px;margin-top:40px}
+.offer-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:center}
+.offer-price{font-size:56px;font-weight:800;background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-.03em}
+.offer-price small{font-size:20px;color:var(--muted);font-weight:500;-webkit-text-fill-color:var(--muted)}
+.feature-list{list-style:none;margin-top:24px}
+.feature-list li{padding:12px 0;color:var(--text);display:flex;align-items:flex-start;gap:12px;font-size:15px}
+.feature-list li::before{content:'✓';color:var(--accent-2);font-weight:700;flex-shrink:0}
+.bio{display:grid;grid-template-columns:1fr 1.5fr;gap:60px;align-items:center}
+.bio-img{aspect-ratio:4/5;background:linear-gradient(135deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:20px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px}
+.faq-item{border-bottom:1px solid var(--line);padding:24px 0;cursor:pointer}
+.faq-q{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:18px;color:var(--text)}
+.faq-plus{width:24px;height:24px;position:relative;flex-shrink:0}
+.faq-plus::before,.faq-plus::after{content:'';position:absolute;background:var(--accent-2);top:50%;left:50%;transition:.3s}
+.faq-plus::before{width:14px;height:2px;transform:translate(-50%,-50%)}
+.faq-plus::after{width:2px;height:14px;transform:translate(-50%,-50%)}
+.faq-item.open .faq-plus::after{transform:translate(-50%,-50%) rotate(90deg);opacity:0}
+.faq-a{max-height:0;overflow:hidden;transition:.3s}
+.faq-item.open .faq-a{max-height:300px;padding-top:14px}
+.footer{padding:60px 0;border-top:1px solid var(--line);text-align:center}
+.footer p{margin:0 auto;font-size:14px}
+@media(max-width:768px){
+.problem-grid,.pillar-grid,.stats{grid-template-columns:1fr}
+.offer-grid,.bio{grid-template-columns:1fr}
+.lead-capture,.offer-box{padding:40px 24px}
+.form-row{flex-direction:column}
+section{padding:70px 0}
+}
+.reveal{opacity:0;transform:translateY(30px);transition:.8s}
+.reveal.in{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+<nav>
+<div class="container nav-inner">
+<div class="logo">24HR <span>TRADING ACADEMY</span></div>
+<a href="#apply" class="nav-cta">Apply Now</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+<div class="eyebrow reveal">FOREX EDUCATION</div>
+<h1 class="reveal">Trade Independently<br>In 3-6 Months.<br><em>That Is The Goal.</em></h1>
+<p class="reveal">352K traders follow this system. Live sessions. Real trades. A structured path from dependent to independent. Here is how the 24hr Trading Academy works.</p>
+<div class="vsl-box reveal">
+<div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+</div>
+<a href="#apply" class="cta-primary reveal">Apply For The Academy</a>
+<div class="stats reveal">
+<div><div class="stat-num">167K</div><div class="stat-label">Instagram</div></div>
+<div><div class="stat-num">185K</div><div class="stat-label">TikTok</div></div>
+<div><div class="stat-num">352K</div><div class="stat-label">Combined</div></div>
+<div><div class="stat-num">3-6</div><div class="stat-label">Months To Independence</div></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="eyebrow reveal">THE PROBLEM</div>
+<h2 class="reveal">Most Traders Stay Stuck.<br>Here Is Why.</h2>
+<p class="reveal" style="font-size:18px">It is not the market. It is the cycle. New strategy, new course, new signal group. Repeat every month. Never build consistency.</p>
+<div class="problem-grid">
+<div class="card reveal"><div class="card-num">MISTAKE 01</div><h3>Strategy Hopping</h3><p>You switch strategies every week. Monday it is supply and demand. Wednesday it is ICT. Friday it is a new indicator from TikTok. Nothing has time to work because you never commit to anything for more than three days.</p></div>
+<div class="card reveal"><div class="card-num">MISTAKE 02</div><h3>Signal Dependency</h3><p>You follow signals and copy trades. Your account grows when the signals hit. Then the signal provider has a bad week, you panic, and you take manual trades with no system. That is when the account blows.</p></div>
+<div class="card reveal"><div class="card-num">MISTAKE 03</div><h3>No Live Proof</h3><p>Your mentor shows screenshots after the trade closes. Never a live entry. Never real-time analysis. You are learning theory from someone who might not even trade. And you have no way to verify it.</p></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="eyebrow reveal">THE SYSTEM</div>
+<h2 class="reveal">The 24hr Trading Academy Framework</h2>
+<div class="pillar-grid">
+<div class="card reveal"><div class="card-num">PILLAR 1</div><h3>Live Trading Sessions</h3><p>Real money. Real time. You watch the analysis, the entry, the stop loss, and the result. Wins and losses. No screenshots. No hindsight. This is how trust is built.</p></div>
+<div class="card reveal"><div class="card-num">PILLAR 2</div><h3>Structured System</h3><p>Session framework, entry criteria, risk management. One system, taught step by step, practiced until you can execute it without thinking. No overload. No 50 strategies. One.</p></div>
+<div class="card reveal"><div class="card-num">PILLAR 3</div><h3>Independence By Design</h3><p>At month three, I stop calling trades. You call them. If you can trade profitably on your own for two weeks, the skill transferred. That is the goal. Not subscriptions. Independence.</p></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="lead-capture reveal">
+<div class="eyebrow">FREE GUIDE</div>
+<h2>The Forex Trading Blueprint</h2>
+<p style="margin:0 auto">Session timing, risk management basics, and the entry framework taught inside the 24hr Trading Academy. One PDF, no paywall.</p>
+<form class="form-row" onsubmit="event.preventDefault();alert('Check your inbox.')">
+<input type="email" placeholder="Enter your email" required>
+<button type="submit">Get The Blueprint</button>
+</form>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section id="apply">
+<div class="container">
+<div class="eyebrow reveal">THE ACADEMY</div>
+<h2 class="reveal">24hr Trading Academy</h2>
+<div class="offer-box reveal">
+<div class="offer-grid">
+<div>
+<div class="offer-price">Application<small>&nbsp;only · Payment plans available</small></div>
+<p style="margin-top:16px">A structured forex education program for traders who want independence, not dependency. I work with a limited number of students at a time. We build your system, fix your discipline, and get you trading on your own. Investment discussed on the qualification call.</p>
+<ul class="feature-list">
+<li>Complete forex trading system with defined entries and risk rules</li>
+<li>Live trading sessions with real-time analysis and execution</li>
+<li>Step-by-step curriculum for 3-6 month independence</li>
+<li>Direct access for trade reviews and questions</li>
+<li>Active trader community working the same system</li>
+<li>Trading journal templates and weekly review framework</li>
+<li>Independence test at month three</li>
+</ul>
+</div>
+<div>
+<div style="background:rgba(124,58,237,.06);border:1px solid rgba(124,58,237,.18);border-radius:16px;padding:32px;text-align:center">
+<div class="eyebrow">STUDENT RESULT</div>
+<h3 style="margin-bottom:12px">14 Months Of Losing. Then This.</h3>
+<p style="margin:0 auto 24px">Tried three courses and two signal groups. Down $4,200. After simplifying to one system and one session, passed his first funded challenge in three months.</p>
+<a href="#" class="cta-primary" style="width:100%">Apply Now</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="bio">
+<div class="bio-img reveal">[Fuaadh's photo]</div>
+<div class="reveal">
+<div class="eyebrow">ABOUT FUAADH</div>
+<h2>Live Trader. Forex Mentor. Academy Founder.</h2>
+<p style="font-size:17px;margin-top:20px">I built the 24hr Trading Academy because most forex education is broken. Courses with no live trading. Mentors who teach theory but never show execution. Students who pay monthly forever and never learn to trade on their own.</p>
+<p style="margin-top:16px">352,000 people follow the journey across Instagram and TikTok. I trade live, show real results, and build students who do not need me after 3-6 months. London and Dubai. The charts do not care where you are.</p>
+</div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container" style="max-width:820px">
+<div class="eyebrow reveal">FAQ</div>
+<h2 class="reveal">Common Questions</h2>
+<div style="margin-top:40px">
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>Do I need trading experience?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>Some experience is recommended. You should know what a candlestick chart looks like and have at least a few months of screen time. Complete beginners may need foundational work first.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>How is this different from other forex courses?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>Two things. First, live trading sessions where I execute in real time with students watching. Not screenshots. Live entries. Second, the independence goal. The program is designed so you do not need me after 3-6 months. Most courses want you subscribed forever.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>What instruments do you trade?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>Forex pairs primarily. The system is built around session timing, risk management, and price action principles that apply across major pairs. Specific instruments covered inside the academy.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>Can this help me pass a prop firm challenge?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>Yes. The risk management framework is specifically designed to stay within prop firm drawdown limits. Multiple students have used the system to pass funded challenges.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>What if I am in a different timezone?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>Live sessions run during London and New York sessions. Recordings are available for those who cannot attend live. Coaching calls are scheduled around your availability.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="text-align:center">
+<div class="container">
+<h2 class="reveal">Stop Collecting Strategies.<br>Start Building Independence.</h2>
+<p class="reveal" style="margin:20px auto 40px">Limited spots. Application review takes 48 hours.</p>
+<a href="#apply" class="cta-primary reveal">Apply Now</a>
+</div>
+</section>
+
+<footer class="footer">
+<div class="container">
+<p>&copy; 2026 24hr Trading Academy. All rights reserved.</p>
+</div>
+</footer>
+
+<script>
+const obs=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(e=>obs.observe(e));
+</script>
+</body>
+</html>
